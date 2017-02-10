@@ -14,7 +14,9 @@ We encourage you to contribute (e.g. new features, bug fixes, more sensors, a gr
   
 # First prototype  
   
-Hello, I was the first version  
+The first delivered prototype board was the Movidius MV0182 development board. It included the core Myriad2 SoC, cameras and other ancillary components.  
+  
+[[]]  
   
 [Read more](https://github.com/EyesOfThings/Hardware/wiki/First-prototype)
   
