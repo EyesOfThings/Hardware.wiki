@@ -2,7 +2,7 @@
   
 | **Boards** | | |
 |  :----------- | :----------- | :----------- |
-|[First prototype]()| [DevBoard]() | [Factor-form board]() |   
+|[First prototype](https://github.com/EyesOfThings/Hardware/wiki#first-prototype)| [DevBoard](https://github.com/EyesOfThings/Hardware/wiki#devboard) | [Factor-form board](https://github.com/EyesOfThings/Hardware/wiki#factor-form-board) |   
   
 # Overview  
   
