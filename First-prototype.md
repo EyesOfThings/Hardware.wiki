@@ -12,7 +12,7 @@ The main development kit contains the application processor. The image sensor wi
   
 The prototype board is the Movidius MV0182 R3 development board. It includes the core Myriad2 SoC, cameras and other ancillary components.  
   
-[[]]  
+[[images/physicalPrototypeBoard.png]]  
   
 WiFi connectivity is added to the board through the TI CC3100 component. This is a chip optimized for the "Internet of Things", released January 2015.  
   
@@ -36,7 +36,7 @@ The WiFi module was selected for EoT  carefully among a number of candidates. Th
 - WiFi CERTIFIED modules, with ability to request certificate transfer for WiFi alliance members.  
 - Eval modules available from TI.  
   
-[[]]
+[[images/wifiModule.png]]
   
 # Additional information  
   
