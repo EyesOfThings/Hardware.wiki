@@ -1,4 +1,36 @@
-Here is DevBoard
+# Index  
+  
+1. EoT DevBoard Kit Contents  
+1. DevBoard Powerup Sequence  
+  
+# EoT DevBoard Kit Contents  
+  
+- Power supply unit (Input: 120/240V AC: Output: 5V, 3A DC)  
+- EoT DevBoard  
+- NanEye 2D sensor and connector  
+- Mv200 dual camera daughterboard (SN200)  
+- Mv198 power measurement daughterboard (SN198)  
+- TI CC3100 WiFi module  
+- Olimex JTAG interface and JTAG cable  
+- Tripod and mount  
+  
+# DevBoard Powerup Sequence  
+  
+After applying power by connecting the PSU to the power jack (centre pin positive) on the EoT DevBoard the following sequence should be observed:  
+  
+1. D14 should be immediately illuminate  
+1. After a delay of 2s the following LEDs should simultaneously illuminate:  
+   - D11, D12 on the EoT DevBoard  
+   - PWR, nHIB and RST and the C3100 WiFi module Powerup complete.  
+  
+[[]]
+  
+Note that there is no ON/OFF switch on the EoT DevBoard. Power-up/power-down is achieved by connecting/disconnecting the PSU to/from the power jack on the DevBoard.
+
+
+
+
+
 
 [GettingstartonEoTDevBoard_1.1](documents/GettingstartedonEoTDevBoard_1.1.pdf)  
   
