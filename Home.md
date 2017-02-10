@@ -24,7 +24,7 @@ The first delivered prototype board was the Movidius MV0182 development board. I
   
 Each component in the Developer Board (DevBoard) are attached on the board. The most important components in the board are: FPGA, PMIC, Myriad2 and BMS Flash. Additionally, the EoT DevBoard Kit provide other helpful elements such as power supply unit, WiFi module or tripod and mount.
 
-You can see all board's components [here](components/EoT DevBoard Rev1 Photos1.pdf).
+You can see all board's components [here](documents/EoT DevBoard Rev1 Photos1.pdf).
   
 [Read more](https://github.com/EyesOfThings/Hardware/wiki/DevBoard)  
   
