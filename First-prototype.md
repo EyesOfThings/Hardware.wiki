@@ -40,7 +40,7 @@ The WiFi module was selected for EoT  carefully among a number of candidates. Th
   
 # Additional information  
   
-Additional information can be founded in following links:
+Additional information can be checked in following links:
 
 - About [First Prototype](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D2.1.pdf)  
 - About [WiFi module](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D2.4.pdf)  
