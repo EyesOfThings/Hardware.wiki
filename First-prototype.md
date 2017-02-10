@@ -1,10 +1,10 @@
 # Index  
   
-1. Introduction  
-1. WiFi Module  
-   - Introduction  
-   - Features of CC3100   
-1. Additional information  
+1. [Introduction](https://github.com/EyesOfThings/Hardware/wiki/First-prototype#introduction)  
+1. [WiFi Module](https://github.com/EyesOfThings/Hardware/wiki/First-prototype#wifi-module)  
+   - [Introduction](https://github.com/EyesOfThings/Hardware/wiki/First-prototype#introduction-1)  
+   - [Features of CC3100](https://github.com/EyesOfThings/Hardware/wiki/First-prototype#features-of-cc3100)   
+1. [Additional information](https://github.com/EyesOfThings/Hardware/wiki/First-prototype#additional-information)  
   
 # Introduction  
   
