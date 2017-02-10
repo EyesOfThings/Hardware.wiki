@@ -42,6 +42,6 @@ The WiFi module was selected for EoT  carefully among a number of candidates. Th
   
 Additional information can be founded in following links:
 
-- About First prototype in general point of view --> [First Prototype](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D2.1.pdf)  
-- About WiFi module and how connect each component --> [WiFi module](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D2.4.pdf)  
+- About First prototype --> [First Prototype](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D2.1.pdf)  
+- About WiFi module --> [WiFi module](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D2.4.pdf)  
   
