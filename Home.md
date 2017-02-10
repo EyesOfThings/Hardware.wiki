@@ -14,15 +14,23 @@ We encourage you to contribute (e.g. new features, bug fixes, more sensors, a gr
   
 # First prototype  
   
-Hello, I was the first version
+Hello, I was the first version  
+  
+[Read more](https://github.com/EyesOfThings/Hardware/wiki/First-prototype)
   
 # DevBoard  
   
 Second version here  
   
+[Read more](https://github.com/EyesOfThings/Hardware/wiki/DevBoard)  
+  
 # Factor-form board  
   
 I am the last one  
+  
+[Read more](https://github.com/EyesOfThings/Hardware/wiki/Factor-form-board)  
+  
+
   
 
 
