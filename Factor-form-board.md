@@ -1,11 +1,6 @@
 # Index  
   
 1. [Introduction](https://github.com/EyesOfThings/Hardware/wiki/Factor-form-board#introduction)  
-1. [Technical Specifications](https://github.com/EyesOfThings/Hardware/wiki/Factor-form-board#technical-specifications)  
-   - [Physical](https://github.com/EyesOfThings/Hardware/wiki/Factor-form-board#physical)  
-   - [Interfaces](https://github.com/EyesOfThings/Hardware/wiki/Factor-form-board#interfaces)  
-   - [Power delivery](https://github.com/EyesOfThings/Hardware/wiki/Factor-form-board#power-delivery)  
-   - [Open source software](https://github.com/EyesOfThings/Hardware/wiki/Factor-form-board#open-source-software)  
 1. [Additional information](https://github.com/EyesOfThings/Hardware/wiki/Factor-form-board#additional-information)  
   
 # Introduction  
