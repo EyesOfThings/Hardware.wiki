@@ -1,8 +1,8 @@
 # Index  
   
-1. [EoT DevBoard Kit Contents]()  
-1. [DevBoard Powerup Sequence]()  
-1. [Additional information]()  
+1. [EoT DevBoard Kit Contents](https://github.com/EyesOfThings/Hardware/wiki/DevBoard#eot-devboard-kit-contents)  
+1. [DevBoard Powerup Sequence](https://github.com/EyesOfThings/Hardware/wiki/DevBoard#devboard-powerup-sequence)  
+1. [Additional information](https://github.com/EyesOfThings/Hardware/wiki/DevBoard#additional-information)  
   
 # EoT DevBoard Kit Contents  
   
