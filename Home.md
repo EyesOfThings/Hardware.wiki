@@ -15,7 +15,7 @@ We encourage you to contribute (e.g. new features, bug fixes, more sensors, a gr
   
 # First prototype  
   
-The first delivered prototype board included the core Myriad2 SoC, cameras and other ancillary components.  
+The first prototype EoT board was based on a Movidius development board with the Myriad2 SoC, cameras and other ancillary components, see photo.  
   
 [[images/firstEoTboard.JPG]]  
   
@@ -23,7 +23,7 @@ The first delivered prototype board included the core Myriad2 SoC, cameras and o
   
 # DevBoard  
   
-In the second delivered prototype board, it was designed a board that contained each component (each module) included in the first prototype board. Each component in the Developer Board (DevBoard) are attached on the board. The most important ones are: FPGA, PMIC, Myriad2 and BMS Flash. Additionally, the EoT DevBoard Kit provide other helpful elements such as power supply unit, WiFi module or tripod and mount. You can see all of them [here](documents/EoT DevBoard Rev1 Photos1.pdf).  
+For the second prototype, a board was designed that basically contained all the required components in a much smaller space. Some unused components were removed, such as Ethernet and HDMI output. You can see the so called 'DevBoard' [here](documents/EoT DevBoard Rev1 Photos1.pdf).  
   
 [[images/devEoTBoard.png]]  
   
@@ -31,7 +31,7 @@ In the second delivered prototype board, it was designed a board that contained 
   
 # Factor-form board  
   
-The final EoT factor-form board device is a is a custom-designed 8-layer high density PCB, optimised for low cost, size and power efficiency. All processing and control is performed by the low-power Myriad2 MA2450 VPU. The system supports always-on vision processing using a range of low-power visual sensors.  
+The final EoT factor-form board is a custom-designed 8-layer high density PCB, optimised for low cost, size and power efficiency.  
   
 [[images/finalEoTboard.png]]  
   
