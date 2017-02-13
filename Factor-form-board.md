@@ -12,6 +12,52 @@ Additional peripherals such as a tri-axial gyroscope, tri-axial accelerometer, m
   
 # Technical Specifications  
   
+## Physical
+  
+| **Physical** | |
+|  :----------- | :----------- | 
+| Dimensions 46x56 mm | Operating temperature 32 o 158ºF (0 to 70ºC) |  
+  
+## Interfaces  
+  
+| **Interfaces** | |
+|  :----------- | :----------- | 
+|Micro-SD card slot | USB 3.0 Type AB connector|
+|4 pin NanEye2D (NanEyeRS)  LVDS connector |LSLHM connector (2HM01B0, 1 IMX208)| 
+|WiFi TI CC3100 module (w. onboard antenna)|Motor control connector|
+|4 Buttons (1 on/off, 3 general purpose)|LEDs (1 power, 1 battery charging, 1 battery status, 3 user)|
+|Dip-Switches (5 boot, 1 user, 1 board power off, 1 wakeup)| Audio connector (mic and speaker)|
+|Breakout connector (NanEye, Himax, GPIOs, I2S, MIPI, SPI, power, UART, I2C, PWM, WiFi programmer)||
+  
+##Power delivery  
+  
+| **Power delivery** | | 
+|  :----------- | :----------- | 
+|USB 3.0 Type AB connector (5V) | Lithium Ion Battery (3.7 V) |
+|Internal battery charger|Battery status/charging indicator|
+|Ricoh RC5T619 PMU||
+  
+## Open source software  
+  
+| **WiFi data transfer** | | 
+|  :----------- | :----------- | 
+|WiFi Myriad connection|WiFi driver and high level library |
+|MQTT protocol||
+   
+| **Camera** | | 
+|  :----------- | :----------- | 
+|Camera interface sotfware|RTSP server, video streaming library | 
+ 
+ 
+
+
+
+
+
+
+| **Interfaces** | | 
+|  :----------- | :----------- | 
+|| | 
 
   
 
