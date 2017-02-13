@@ -47,24 +47,51 @@ Additional peripherals such as a tri-axial gyroscope, tri-axial accelerometer, m
 | **Camera** | | 
 |  :----------- | :----------- | 
 |Camera interface sotfware|RTSP server, video streaming library | 
- 
- 
-
-
-
-
-
-
-| **Interfaces** | | 
+  
+| **Peripherals** | | 
 |  :----------- | :----------- | 
-|| | 
-
+|Input buttons/DIP switches|SD card management |
+|Cryptography for SD card|Audio input and output|
+|Motor control| |
   
-
+| **Bootloader** | | 
+|  :----------- | :----------- | 
+|Bootloader| Elf loader|
+|FlashIO|Flasher|
   
+| **Device Control mode API** | | 
+|  :----------- | :----------- | 
+|Control mode API (server)|Control mode desktop application |
+|Control mode Android app|Time library|
+|Google Play Android app||
+  
+| **Scripting with Python** | | 
+|  :----------- | :----------- | 
+|MicroPython server|MicroPython client | 
+  
+| **Computer vision** | | 
+|  :----------- | :----------- | 
+|Movidius MvCv library|Movidius CNN engine | 
+|Colour histogram matching|Keypoint matching|
+|Rotation-invariant face detector|Sparse optical flow|
+|Sparse optical flow|LibCCV for Myriad2|
+|OpenCV 1.0 for Myriad2|Quirc for Myriad2|
+|OpenCV 2.4 in the Cloud support|Google Cloud Vision API support|
+|Tiny-dnn CNN engine for Myriad2||
+  
+| **Other libraries/appplications** | | 
+|  :----------- | :----------- | 
+|MQTT client|MAVLINK (protocol for drone control and telemetry) | 
+|JSON parser||
+  
+| **Available demos** | | 
+|  :----------- | :----------- | 
+|Histogram matching example|Optical Flow based on OpenCV 1.0 |
+|QR code detection and recognition|Audio output, audio recording|
+|Text detection|Facial expression recognition|
+|Number recognition using Google|Cloud Vision API|
+|Emotion recognition using Tiny-dnn|Push notifications| 
 
-
- 
 
   
 Help:  
