@@ -23,7 +23,7 @@ The first delivered prototype board included the core Myriad2 SoC, cameras and o
   
 # DevBoard  
   
-Each component in the Developer Board (DevBoard) are attached on the board. The most important ones are: FPGA, PMIC, Myriad2 and BMS Flash. Additionally, the EoT DevBoard Kit provide other helpful elements such as power supply unit, WiFi module or tripod and mount. You can see all of them [here](documents/EoT DevBoard Rev1 Photos1.pdf).  
+In the second delivered prototype board, it was designed a board that contained each component (each module) included in the first prototype board. Each component in the Developer Board (DevBoard) are attached on the board. The most important ones are: FPGA, PMIC, Myriad2 and BMS Flash. Additionally, the EoT DevBoard Kit provide other helpful elements such as power supply unit, WiFi module or tripod and mount. You can see all of them [here](documents/EoT DevBoard Rev1 Photos1.pdf).  
   
 [[images/devEoTBoard.png]]  
   
