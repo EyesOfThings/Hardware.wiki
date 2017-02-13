@@ -6,7 +6,7 @@
    - [Interfaces](https://github.com/EyesOfThings/Hardware/wiki/Factor-form-board#interfaces)  
    - [Power delivery](https://github.com/EyesOfThings/Hardware/wiki/Factor-form-board#power-delivery)  
    - [Open source software](https://github.com/EyesOfThings/Hardware/wiki/Factor-form-board#open-source-software)  
-1. [Additional information]()  
+1. [Additional information](https://github.com/EyesOfThings/Hardware/wiki/Factor-form-board#additional-information)  
   
 # Introduction  
   
