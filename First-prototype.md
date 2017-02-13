@@ -9,12 +9,8 @@
 # Introduction  
   
 The main development kit contains the application processor. The image sensor will be connected to this kit through a COTS LDVS-to-MIPI converter. For WiFi and 3G/4G connectivity, miniature SDcards will be connected to the processor kit. These components and boards will be assembled in order to have a working prototype for each of the software partners, plus a fourth backup unit.  
-  
-The prototype board is the Movidius MV0182 R3 development board. It includes the core Myriad2 SoC, cameras and other ancillary components.  
-  
-[[images/physicalPrototypeBoard.png]]  
-  
-WiFi connectivity is added to the board through the TI CC3100 component. This is a chip optimized for the "Internet of Things", released January 2015.  
+
+The board includes the core Myriad2 SoC, cameras and other ancillary components. WiFi connectivity is added to the board through the TI CC3100 component. This is a chip optimized for the "Internet of Things", released January 2015.  
   
 
 # WiFi Module  
