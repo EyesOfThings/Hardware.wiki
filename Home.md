@@ -16,7 +16,7 @@ We encourage you to contribute (e.g. new features, bug fixes, more sensors, a gr
   
 The first delivered prototype board included the core Myriad2 SoC, cameras and other ancillary components.  
   
-[[images/eotplataforma.JPG]]  
+[[images/firstEoTboard.JPG]]  
   
 [Read more](https://github.com/EyesOfThings/Hardware/wiki/First-prototype)
   
