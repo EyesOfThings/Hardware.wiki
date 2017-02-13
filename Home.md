@@ -32,23 +32,7 @@ You can see all board's components [here](documents/EoT DevBoard Rev1 Photos1.pd
   
 The final EoT factor-form board device is a is a custom-designed 8-layer high density PCB, optimised for low cost, size and power efficiency. All processing and control is performed by the low-power Myriad2 MA2450 VPU. The system supports always-on vision processing using a range of low-power visual sensors.  
   
-[[]]  
-  
-[Read more]()  
-  
-
-
-
+[[images/finalEoTboard.png]]  
   
 [Read more](https://github.com/EyesOfThings/Hardware/wiki/Factor-form-board)  
   
-
-  
-
-
-
-
-
-  
-
-
