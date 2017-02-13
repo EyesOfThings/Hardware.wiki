@@ -15,5 +15,5 @@ Additional peripherals such as a tri-axial gyroscope, tri-axial accelerometer, m
   
 Additional information can be checked in following links:  
   
-- About [EoT product brief](https://github.com/EyesOfThings/Hardware/blob/master/FFBoard/EoTproductbrief.pdf)  
+- About [EoT product brief](https://github.com/EyesOfThings/Hardware/blob/master/Boards/FFBoard/EoTproductbrief.pdf)  
   
