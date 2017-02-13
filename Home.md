@@ -15,7 +15,7 @@ We encourage you to contribute (e.g. new features, bug fixes, more sensors, a gr
   
 # First prototype  
   
-The first prototype EoT board was based on a Movidius development board with the Myriad2 SoC, cameras and other ancillary components, see photo.  
+The first prototype EoT board was based on a Movidius development board with the Myriad2 SoC, camera daughtercards, Wifi development boards, level shifter board, etc, see photo.  
   
 [[images/firstEoTboard.JPG]]  
   
