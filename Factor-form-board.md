@@ -14,6 +14,8 @@ The final [EoT](http://eyesofthings.eu/?page_id=228) factor-form board device is
   
 Additional peripherals such as a tri-axial gyroscope, tri-axial accelerometer, magnetometer, and microphone enable a progressive activation approach for the processing of ‘interesting’ events. Based on the sensor data and the information extracted from visual processing and neural inference, decisions coupled with relevant metadata can be communicated via the integrated low-power Wi-Fi module to external devices or to the cloud. In personal assistant use-cases, audio cues for prompting and notification are enabled via a complete on-board audio codec. Integrated level shifters expose motor control pins for glueless, yet generic, robotic control (GPIOs, PWMs, I2C, UART). By combining Myriad2, sensors, low-power board design and energy efficient component selection, the EoT platform can run for up to 24 hours from a fully charged Lithium-ion Polymer (Li-Po) battery. USB and encrypted micro-SD functionality support rapid development and secure data logging modalities.  
   
+[[images/scheduleFinalEoT.png]]  
+  
 # Technical Specifications  
   
 ## Physical
